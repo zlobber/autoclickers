@@ -40,7 +40,7 @@ TEST-QUI1-UIKO-0001
 
 #### YOUTUBE VIDEO
 
-[![TEST KEY FOR THE HETIC X.1000 ROUTINE TASK AUTOMATION PROGRAM](https://img.youtube.com/vi/KU32LJAXJnY/0.jpg)](https://www.youtube.com/watch?v=KU32LJAXJnY)
+[![TEST KEY FOR THE HETIC X.1000 ROUTINE TASK AUTOMATION PROGRAM](https://img.youtube.com/vi/z_F03bEPkoM/0.jpg)](https://www.youtube.com/watch?v=z_F03bEPkoM)
 
 #### Support under the program
 
