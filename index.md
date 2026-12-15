@@ -7,7 +7,7 @@ layout: default
 This program is actively supported and developed. My contacts are below. Feel free to ask questions about the program; I’ll be happy to answer them.
 
 
-[Hetic X.1000  download ](https://www.dropbox.com/scl/fi/y51m6dbjtougwwnv56s9o/HeticX1000_Installer.exe?rlkey=8l0scxox9gui6k9edv72grk3d&st=8te0svwg&dl=1)
+[Hetic X.1000  download ](https://github.com/zlobber/mysoft/releases/download/htx/HeticX1000EN.exe)
 
 [Official website](https://heticx.ru/)
 
